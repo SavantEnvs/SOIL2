@@ -1,0 +1,11 @@
+project: savantenvs/SOIL2
+target: fuzz_hdr_legacy
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_hdr_legacy/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_hdr_legacy
+    libfuzzer: true
+    timeout: 5

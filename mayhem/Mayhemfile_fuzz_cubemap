@@ -1,0 +1,11 @@
+project: savantenvs/SOIL2
+target: fuzz_cubemap
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_cubemap/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_cubemap
+    libfuzzer: true
+    timeout: 5

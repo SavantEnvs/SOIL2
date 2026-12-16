@@ -1,0 +1,62 @@
+img_test.png decode 256 256 4 dc4bec68e04fbfae
+img_test.png texture 1 256 256
+img_test.bmp decode 256 256 3 d86396ee11445f42
+img_test.bmp texture 1 256 256
+img_test.tga decode 256 256 4 dc4bec68e04fbfae
+img_test.tga texture 1 256 256
+img_test_indexed.tga decode 256 256 3 adab277c64b23d4e
+img_test_indexed.tga texture 1 256 256
+img_mars.jpg decode 512 512 3 5a58086eedd66abb
+img_mars.jpg texture 1 512 512
+lenna1.jpg decode 540 600 3 41ca382a3dec750b
+lenna1.jpg texture 1 1024 1024
+test_rect.png decode 800 600 1 311df91d7b4fc120
+test_rect.png texture 1 1024 1024
+png_sprite_sheet.png decode 124 140 4 e7052b97b7abdf5b
+png_sprite_sheet.png texture 1 128 256
+BC1_cubemap.dds decode 128 768 4 de57bd470105d5db
+BC1_cubemap.dds texture 0 0 0
+BC3.dds decode 256 256 4 9f6f05511dd1b6e6
+BC3.dds texture 1 256 256
+BC5u.dds decode 256 256 4 782cff10f08507b4
+BC5u.dds texture 1 256 256
+DX10_BC5_unorm.dds decode fail
+DX10_BC5_unorm.dds texture 1 256 256
+test_dx10_bc1_unorm.dds decode fail
+test_dx10_bc1_unorm.dds texture 1 16 16
+test_dx10_bc7_unorm.dds decode fail
+test_dx10_bc7_unorm.dds texture 1 16 16
+test_dx10_rgba8_unorm.dds decode fail
+test_dx10_rgba8_unorm.dds texture 1 16 16
+test_dx10_bgra8_srgb.dds decode fail
+test_dx10_bgra8_srgb.dds texture 1 16 16
+test_dx10_r16_float.dds decode fail
+test_dx10_r16_float.dds texture 1 16 16
+test_rgba32_float.dds decode fail
+test_rgba32_float.dds texture 1 16 16
+test_legacy_dxt2.dds decode 16 16 4 ded3c5c27b96da9e
+test_legacy_dxt2.dds texture 1 16 16
+test_legacy_bc4u.dds decode fail
+test_legacy_bc4u.dds texture 1 16 16
+test_bc6h_uf16_cubemap.dds decode fail
+test_bc6h_uf16_cubemap.dds texture 0 0 0
+test_image_pvrtc4bpp.pvr decode 128 128 4 b0148674aac06662
+test_image_pvrtc4bpp.pvr texture 1 128 128
+test_image_rgba8888.pvr decode 128 128 4 12f2455f49ac10e7
+test_image_rgba8888.pvr texture 1 128 128
+test_image_rgb888.pvr decode 128 128 4 41b0141b85554e00
+test_image_rgb888.pvr texture 1 128 128
+test.pkm decode 512 512 3 d1edf2a822f6a74a
+test.pkm texture 1 512 512
+etc1_rgb8.pkm decode 13 9 3 dcb22f5170fc3c14
+etc1_rgb8.pkm texture 1 13 9
+etc2_rgba8.pkm decode 13 9 4 51fd74daa25ee9e4
+etc2_rgba8.pkm texture 1 13 9
+eac_r11.pkm decode 13 9 1 3a8db1f760e58b58
+eac_r11.pkm texture 1 13 9
+astc_4x4.astc decode fail
+astc_4x4.astc texture 1 13 9
+astc_12x12.astc decode fail
+astc_12x12.astc texture 1 13 9
+test_native_hdr.hdr decode 16 16 3 c347946743399639
+test_native_hdr.hdr texture 1 16 16

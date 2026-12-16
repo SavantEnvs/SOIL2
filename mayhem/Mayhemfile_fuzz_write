@@ -1,0 +1,11 @@
+project: savantenvs/SOIL2
+target: fuzz_write
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_write/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_write
+    libfuzzer: true
+    timeout: 5
